@@ -1,0 +1,4 @@
+Név: Lucian,	HP: 554,4
+Név: Lulu,	HP: 552,76
+Név: Lux,	HP: 477,72
+Név: Nautilus,	HP: 576,48
